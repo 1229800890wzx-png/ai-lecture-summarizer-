@@ -1,0 +1,5 @@
+{
+  "name": "ClassScribe AI",
+  "description": "Record classroom audio, transcribe it, and automatically generate detailed tutorials.",
+  "requestFramePermissions": ["microphone"]
+}
